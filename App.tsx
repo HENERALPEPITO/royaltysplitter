@@ -101,7 +101,7 @@ function App() {
           </motion.div>
           
           <h1 className="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
-            Split Royalties by Composer
+            Split Royalties by Good Life
           </h1>
           <p className="text-lg text-slate-500 max-w-2xl mx-auto">
             Upload your master CSV file. We'll automatically parse, group by Song Composer(s), and export individual reports.
